@@ -4,11 +4,14 @@
 
 <!-- [tool call] の行は、表示された行をそのまま貼り付けてください。終わらなかった STEP は、空欄のままでかまいません。 -->
 
-- STEP 1 のツールの名前：
-- STEP 2 の [tool call]：
-- STEP 3 の [tool call]：
-- STEP 4 の [tool call]：
+- STEP 1 のツールの名前：glossary_search_glossary
+- STEP 2 の [tool call]：glossary_search_glossary({'query': '3レベル'})
+- STEP 3 の [tool call]：fetch_fetch({'url': 'https://modelcontextprotocol.io/'})
+- STEP 4 の [tool call]：aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Amazon S3 Versioning overview what is it'})
 - 気づき・疑問：
+  - 設定ファイルにサーバーを書き足すだけで、エージェントのコードを変えずにツールが増えた。
+  - ツールが 7 個になっても、モデルは質問に合うツールを選べた。ただし使わないツールの定義の分も、入力トークンが増える。
+  - fetch の説明文に、モデルへの指示を上書きするような文が入っていた。足す前に説明文を読んでおくべきだと思った。
 
 ## 宿題
 
